@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="A2.1.2_CalculadoraBasica/A2.1.2_CalculadoraBasica.csproj" />
+  <Project Path="A2.1.3_Imagen/A2.1.3_Imagen.csproj" Id="33da27b7-bc6a-45b9-b54a-9c841b919131" />
+  <Project Path="A2.1.4_CaracteresLimitados/A2.1.4_CaracteresLimitados.csproj" Id="3bbeb0c1-a6c0-486f-bbf5-50be1defe3b1" />
+  <Project Path="A2.1.5_FormatoTexto/A2.1.5_FormatoTexto.csproj" Id="d2ec0563-1202-4eec-ab08-edbc5dee0625" />
+  <Project Path="Ejercicios A2.1/A2.1.1_AdivinaNumero.csproj" />
+</Solution>

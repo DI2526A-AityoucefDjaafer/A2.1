@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "A2.1.3_Imagen/1.0.0": {
+        "runtime": {
+          "A2.1.3_Imagen.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "A2.1.3_Imagen/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

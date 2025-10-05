@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>A2._1._6_Opacidad</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets\opacity_icon_144190.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\opacity_icon_144190.ico" />
+    <None Remove="episodioIV.jpg" />
+    <None Remove="episodioV.jpg" />
+    <None Remove="episodioVI.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\opacity_icon_144190.ico">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="episodioIV.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="episodioV.jpg" />
+    <Resource Include="episodioVI.jpg" />
+  </ItemGroup>
+
+</Project>

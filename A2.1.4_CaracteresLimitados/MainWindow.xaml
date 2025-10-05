@@ -1,0 +1,30 @@
+﻿<Window x:Class="A2._1._4_CaracteresLimitados.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:A2._1._4_CaracteresLimitados"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+	
+	<Grid Margin="10">
+		<Grid.RowDefinitions>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="Auto"/>
+		</Grid.RowDefinitions>
+
+		<TextBox x:Name="txtEntrada"
+                 Grid.Row="0"
+                 TextWrapping="Wrap"
+                 AcceptsReturn="True"
+                 VerticalScrollBarVisibility="Auto"
+                 FontSize="14"
+                 TextChanged="txtEntrada_TextChanged"/>
+
+		<TextBlock x:Name="lblContador"
+                   Grid.Row="1"
+                   HorizontalAlignment="Right"
+                   Margin="0,5,0,0"
+                   FontWeight="Bold"/>
+	</Grid>
+</Window>

@@ -1,0 +1,41 @@
+﻿<Window x:Class="A2._1._5_FormatoTexto.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:A2._1._5_FormatoTexto"
+        mc:Ignorable="d"
+        Title="Formato de texto" Height="450" Width="800">
+	<Grid Margin="10">
+		<Grid.RowDefinitions>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="*"/>
+		</Grid.RowDefinitions>
+
+		<StackPanel Orientation="Horizontal" Grid.Row="0" Margin="0,0,0,5">
+			<Label Content="Ingrese texto:" VerticalAlignment="Center"/>
+			<TextBox x:Name="EntradaTexto" Width="300" Margin="5,0"/>
+		</StackPanel>
+
+		<StackPanel Orientation="Horizontal" Grid.Row="1" Margin="0,0,0,5">
+			<CheckBox x:Name="CheckNegrita" Content="Negrita" Margin="5,0"/>
+			<CheckBox x:Name="CheckCursiva" Content="Cursiva" Margin="5,0"/>
+		</StackPanel>
+
+		
+		<StackPanel Orientation="Horizontal" Grid.Row="2" Margin="0,0,0,5">
+			<Label Content="Color:" VerticalAlignment="Center"/>
+			<RadioButton Content="Azul" GroupName="Color" IsChecked="True" Checked="ColorChanged" Margin="5,0"/>
+			<RadioButton Content="Rojo" GroupName="Color" Checked="ColorChanged" Margin="5,0"/>
+			<RadioButton Content="Verde" GroupName="Color" Checked="ColorChanged" Margin="5,0"/>
+		</StackPanel>
+
+		<ScrollViewer Grid.Row="3" VerticalScrollBarVisibility="Auto">
+			<TextBlock x:Name="TextoFormateado" TextWrapping="Wrap" FontSize="14"/>
+		</ScrollViewer>
+
+		<Button Content="Aplicar Formato" Grid.Row="4" Margin="0,10,0,0" Click="AplicarFormato_Click"/>
+	</Grid>
+</Window>
